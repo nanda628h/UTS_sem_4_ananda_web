@@ -22,6 +22,11 @@ Proyek ini juga saya gunakan sebagai bahan eksperimen untuk artikel saya tentang
 
 
 
+https://github.com/user-attachments/assets/4f5e4638-abd6-4d15-ad82-de230a28148d
+
+
+
+
 
 ## 🛠️ Tech Stack
 
